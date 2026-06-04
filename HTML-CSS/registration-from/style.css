@@ -1,0 +1,22 @@
+.box{
+    width: 400px;
+    background-color: #d3afb5;
+    border: 5px black double;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: medium;
+    font-weight: 400;
+    text-align: left;
+    
+}
+button{
+    font-weight: 700;
+    color: black;
+    background-color: rgb(63, 165, 63);
+    text-align: center;
+    
+}
+#reset{
+    font-weight: 500;
+    background-color: #b40b0baf;
+    text-align: center;
+}
