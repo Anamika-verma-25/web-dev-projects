@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width initial-scale=1.0">
+        <title>Registration Form</title>
+        <link rel="stylesheet" href="style2.css">
+    </head>
+    <body>
+        <div class="box">
+            <form action="/action.php">
+                <h2>Student Registration Form</h2>
+                <label class="info">First name:
+                    <input type="text" placeholder="Enter your first name">
+                </label>
+                <br><br>
+                <label class="info">Last name:
+                    <input type="text" placeholder="Enter your last name">
+                </label>
+                <br><br>
+                <label for="photo">Upload Photo</label>
+                <input type="file" accept="image/*" id="photo">
+                <br><br>
+                <label>Date of birth:
+                    <input type="date" name="dob">
+                </label>
+                <br><br>
+                <label class="info">Email:
+                    <input type="email">
+                </label>
+                <br><br>
+                <label class="info">Password:
+                    <input type="password">
+                </label>
+                <br><br>
+                <label class="info">Re-type Password:
+                    <input type="password">
+                </label>
+                
+                <br><br>
+                <label class="info">Contact:
+                    <input type="tel" placeholder="Mobile number">
+                </label>
+                
+                <br><br>
+                <label>Gender<br>
+                    <label for="female">
+                        <input type ="radio" value ="Female" name ="Gender" id ="female">Female<br>
+                    </label>
+                    <label for= "male">
+                        <input type ="radio" value ="Male" name ="Gender"id ="male">Male<br>
+                    </label>
+                    <label for= "na">
+                        <input type ="radio" value ="Prefer not to say" name ="Gender"id ="na">Prefer not to say<br>
+                    </label>
+                </label>
+                <br><br>
+                <label> Select Course: </label>
+                <select>
+                    <option>BA</option>
+                    <option>BSc</option>
+                    <option>BCA</option>
+                    <option>BCom</option>
+                    <option>BTech</option>
+                    <option>BBA</option>
+                </select>
+                <br><br>
+                <button type="submit">Submit</button><br><br>
+                <button id="reset" type="reset">Clear Form</button><br><br>
+            </form>
+        </div>
+    </body>
+</html>
